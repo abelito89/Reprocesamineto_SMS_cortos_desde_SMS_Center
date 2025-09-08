@@ -1,0 +1,1 @@
+# Scripts de Bash para Reprocesamiento de SMS cortos colectados del SMS Center
